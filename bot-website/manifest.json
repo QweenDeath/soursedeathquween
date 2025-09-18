@@ -1,0 +1,28 @@
+{
+  "name": "بوت ملكة الموت",
+  "short_name": "ملك الموت",
+  "description": "بوت حماية متقدم لجروبات تليجرام — أوامر سهلة، إحصائيات، حماية من السبام وفريق أدمنز محترف.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#58a6ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
+
+
+
+
+
